@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PSA Foundation</title>
+<meta name="claude:search" content="Fiktivní (IC) webová stránka policejní nadace PSA Foundation pro roleplay server. Informace o nezávislosti na policii, použití darů, způsobu přispění, partnerech a kontaktu. Vzhled: tmavě modrá, signální žlutá, kostkovaný pruh jako na policejních vozech, velké úzké nadpisy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+:root{--navy:#0c1d3a;--blue:#1f4a8c;--yellow:#f2c230;--bg:#f1f3f7;--text:#14203a;--muted:#5b6579;--line:#d8dde7;--panel:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1427;--text:#e6eaf3;--muted:#93a0b8;--line:#1e2c49;--panel:#0f1c36;--navy:#060e1d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1427;--text:#e6eaf3;--muted:#93a0b8;--line:#1e2c49;--panel:#0f1c36;--navy:#060e1d;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Barlow,system-ui,Arial,sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:0 28px}
+.cond{font-family:'Barlow Condensed','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.check{height:20px;background:conic-gradient(var(--blue) 25%,var(--yellow) 0 50%,var(--blue) 0 75%,var(--yellow) 0) 0 0/40px 40px}
+header.nav{background:var(--navy);color:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:9}
+header.nav .w{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-size:24px;font-weight:700}
+.brand svg{width:30px;height:30px;color:var(--yellow)}
+nav{display:flex;gap:26px;font-size:15px;font-weight:500}
+nav a{color:#c4cde0;text-decoration:none}nav a:hover{color:var(--yellow)}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;padding-top:88px;padding-bottom:96px}
+.hero .k{color:var(--yellow);font-size:17px;font-weight:600;margin:0 0 14px}
+.hero h1{font-size:clamp(56px,9vw,120px);line-height:.92;font-weight:700;margin:0 0 26px}
+.hero p.l{font-size:20px;color:#c4cde0;max-width:30em;margin:0 0 34px}
+.btn{display:inline-block;background:var(--yellow);color:#0c1d3a;font-weight:600;padding:14px 32px;text-decoration:none;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.btn:hover{filter:brightness(1.07)}
+.hero svg{width:100%;max-width:340px;justify-self:center;color:var(--yellow);opacity:.95}
+section{padding:80px 0}
+h2{font-size:clamp(34px,5vw,54px);line-height:1;font-weight:700;margin:0 0 28px}
+h2 small{display:block;font-size:16px;color:var(--blue);margin-bottom:12px;font-weight:600;letter-spacing:.14em}
+:root[data-theme="dark"] h2 small{color:var(--yellow)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2 small{color:var(--yellow)}}
+.muted{color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border:1px solid var(--line)}
+.two div{background:var(--panel);padding:34px}
+.two h3{font-size:26px;margin:0 0 10px;font-weight:700}
+.two p{margin:0;color:var(--muted)}
+.two div:first-child{border-top:5px solid var(--yellow)}.two div:last-child{border-top:5px solid var(--blue)}
+.alt{background:var(--navy);color:#fff}
+.alt .muted,.alt .two p{color:#aab5cc}
+.alt h2 small{color:var(--yellow)}
+.alt .two{background:#ffffff18;border-color:#ffffff18}.alt .two div{background:#0f2447}
+.row{display:grid;grid-template-columns:130px 1fr;gap:6px 26px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.row:first-of-type{border-top:1px solid var(--line)}
+.row b{font-family:'Barlow Condensed',sans-serif;font-size:50px;line-height:1;font-weight:700;color:var(--blue)}
+:root[data-theme="dark"] .row b{color:var(--yellow)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .row b{color:var(--yellow)}}
+.row span{font-weight:500;font-size:18px}
+.row i{grid-column:2;display:block;height:6px;background:var(--line)}
+.row i u{display:block;height:100%;background:var(--yellow);text-decoration:none}
+.give{text-align:center}
+.give .n{font-size:clamp(54px,10vw,120px);font-weight:700;color:var(--yellow);line-height:1;margin:14px 0 20px}
+.give p{max-width:34em;margin:0 auto 10px;color:#aab5cc}
+.pt{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border-top:1px solid var(--line)}
+.pt div{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
+.pt b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:26px;text-transform:uppercase;font-weight:700}
+.pt span{color:var(--muted);font-size:15px}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+.ct small{display:block;color:var(--muted);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:4px}
+.ct b{font-size:19px;font-weight:600;word-break:break-word}
+footer{background:var(--navy);color:#8f9bb5;font-size:13px}
+footer .w{padding-top:26px;padding-bottom:30px}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr;padding-top:56px;padding-bottom:64px}.hero svg{max-width:150px;justify-self:start;order:-1}.two{grid-template-columns:1fr}nav{display:none}section{padding:56px 0}.row{grid-template-columns:90px 1fr}.row b{font-size:40px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="w">
+<a class="brand cond" href="#top"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M32 4 56 12v20c0 14-10 22-24 28C18 54 8 46 8 32V12z"/></svg>PSA Foundation</a>
+<nav><a href="#nezavislost">Nezávislost</a><a href="#penize">Použití darů</a><a href="#prispet">Přispět</a><a href="#partneri">Partneři</a><a href="#kontakt">Kontakt</a></nav>
+</div></header>
+
+<div class="hero" id="top">
+<div class="w">
+<div>
+<h1 class="cond">PSA<br>Foundation</h1>
+<p class="l">Pomáháme obětem, rodinám, dětem bez rodin i zdravotně postiženým spoluobčanům.</p>
+<a class="btn" href="#prispet">Přispět</a>
+</div>
+<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M32 3 57 11v21c0 15-11 23-25 29C18 55 7 47 7 32V11z"/><path d="M32 10 50 16v16c0 11-8 17-18 22-10-5-18-11-18-22V16z" stroke-width=".8"/><path d="M32 20v26M21 31h22" stroke-width="3"/></svg>
+</div>
+<div class="check"></div>
+</div>
+
+<section id="nezavislost"><div class="w">
+<h2 class="cond">Nejsme policie.<br>Dar nic nekupuje.</h2>
+<div class="two">
+<div><h3 class="cond">Nezávislá nadace</h3><p>PSA Foundation není součástí policie ani jiné státní složky. Policie nemá vliv na to, komu a na co peníze poskytujeme.</p></div>
+<div><h3 class="cond">Žádné výhody za dar</h3><p>Dárce nezíská prominutí pokuty, přednostní vyřízení ani zásah do řízení.</p></div>
+</div>
+</div></section>
+
+<section id="penize" class="alt"><div class="w">
+<h2 class="cond">Kam putují peníze</h2>
+<p class="muted" style="max-width:34em;margin-bottom:26px">Přibližné rozdělení přijatých darů za poslední uzavřené období.</p>
+<div style="color:var(--text)">
+<div class="row" style="border-color:#ffffff22"><b style="color:var(--yellow)">100 %</b><span>Bankovní příkazy aktuálně putují na standardní charitu ((/charita))</span><i style="background:#ffffff18"><u style="width:100%"></u></i></div>
+</div>
+</div></section>
+
+<section id="prispet"><div class="w give" style="background:var(--panel);border:1px solid var(--line);padding:64px 28px">
+<h2 class="cond" style="margin:0"><small>Jak přispět</small>Bankovní převod na</h2>
+<div class="n cond" style="color:var(--blue)">PSA Foundation</div>
+<p class="muted">Dar je dobrovolný, bez nároku na protihodnotu a nijak nezvýhodňuje dárce.</p>
+</div></section>
+
+<section id="partneri" style="padding-top:0"><div class="w">
+<h2 class="cond">S kým spolupracujeme</h2>
+<div class="pt">
+<div><b>Chcete být partnerem?</b><span>Zájemci o finanční partnerství nebo naopak zájemci o nabytí podpory nás mohou kontaktovat.</span></div>
+</div>
+<p class="muted" style="margin-top:16px;font-size:15px">Partnerství je čistě charitativní a neovlivňuje nezávislost nadace.</p>
+</div></section>
+
+<section id="kontakt" class="alt"><div class="w">
+<h2 class="cond">Ozvěte se nám</h2>
+<div class="ct">
+<div><small>Telefon</small><b>485-173</b></div>
+<div><small>E-mail</small><b>info@psafoundation.ic</b></div>
+</div>
+</div></section>
+
+<footer><div class="check"></div><div class="w">© 2026 PSA Foundation. Správcem a garantem projektu je plk. Ing. Steve Zayas.</div></footer>
+</body>
+</html>
